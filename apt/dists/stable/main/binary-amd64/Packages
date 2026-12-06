@@ -1,6 +1,22 @@
 Package: cli-agent-lint
 Priority: optional
 Section: utils
+Installed-Size: 3556
+Maintainer: Camil-H <Camil-H@users.noreply.github.com>
+Architecture: amd64
+Version: 0.4.0
+Filename: pool/main/c/cli-agent-lint/cli-agent-lint_0.4.0_linux_amd64.deb
+Size: 1540584
+MD5sum: 133ca6e9e1f6c41f042ee32f2c6785a7
+SHA1: 96fa5842575edeaad81c73e5fd3eff8b82ec378e
+SHA256: ed44382ca504063084490a15121b55221be0bc6ada1bc43268bb021e552efcbb
+SHA512: 96f623cf61871b7e3310515a9d7b9d96ba78fd9c045529b306abe660c14c76a0deb5ea4870d432c22c30e89061c1ba346e387a9daae6a2fba6756320475703c8
+Description: Audit CLI tools for AI agent-readiness
+Homepage: https://github.com/Camil-H/cli-agent-lint
+
+Package: cli-agent-lint
+Priority: optional
+Section: utils
 Installed-Size: 3448
 Maintainer: Camil-H <Camil-H@users.noreply.github.com>
 Architecture: amd64
